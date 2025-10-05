@@ -1,0 +1,6 @@
+CompileFlags:
+  Add:
+    - -Wall
+    - -Wno-unused-function
+    - -I/home/gabriel/PongKernel/src/kernel/include # Adapt for your system
+ 
